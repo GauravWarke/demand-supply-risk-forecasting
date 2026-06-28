@@ -1,0 +1,5 @@
+numpy>=1.24
+pandas>=2.0
+# Optional — the forecaster uses statsmodels Holt-Winters if installed, else an
+# EWMA + seasonal fallback (so it runs with the deps above alone):
+# statsmodels>=0.14
